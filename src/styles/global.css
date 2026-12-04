@@ -151,6 +151,41 @@ textarea {
   color: var(--yellow);
 }
 
+.chatgptReqTitle {
+  margin: 0 0 6px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--yellow);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.chatgptReqLead {
+  margin: 0 0 8px;
+  line-height: 1.45;
+}
+
+.chatgptReqList {
+  margin: 0 0 8px;
+  padding-left: 18px;
+  line-height: 1.5;
+}
+
+.chatgptReqList li {
+  margin-bottom: 4px;
+}
+
+.chatgptReqNote {
+  margin: 0;
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+.generateLead {
+  margin: 0 0 14px;
+}
+
 .dropzone {
   display: flex;
   flex-direction: column;

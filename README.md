@@ -19,17 +19,31 @@ npm install
 npm run dev
 ```
 
+<p align="center">
+  <img src="public/logo-source.png" alt="MCP Icon Forge logo — sticky note with MCP plug icon" width="160" />
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/optimize-upload.png" alt="MCP Icon Forge — ChatGPT icon requirements, upload, and export settings" width="320" />
+</p>
+
+## Screenshots
+
+| Requirements & upload | Crop with live KB estimate | Download MCP PNG |
+| --- | --- | --- |
+| ![Optimize home screen](docs/screenshots/optimize-upload.png) | ![Square crop and size estimate](docs/screenshots/optimize-crop.png) | ![Optimized PNG result under 10 KB](docs/screenshots/optimize-download.png) |
+
 ## Features
 
-- **Optimize** — upload JPG/PNG/WebP/GIF, square fit, palette compression via UPNG, auto-pick largest size ≤10 KB
-- **Generate** — describe an icon; Gemini returns an image, then auto-optimize for MCP limits
-- **Trace to SVG** — ImageTracer-based vector export for other uses
-- **Legal gate** — Privacy + Disclaimer on first visit (pattern from [Simon AI Image Kitchen](../AI%20Image%20Kitchen))
+- **Optimize** — upload, **square crop**, live **≤10 KB** estimate, palette compression (UPNG)
+- **Generate** — Gemini BYOK draft icon, then crop and export on Optimize
+- **Trace to SVG** — optional vector export (not for ChatGPT MCP upload)
+- **Legal gate** — Privacy + Disclaimer on first visit
 - **Security** — no backend; API keys in session memory only; CSP meta tag
 
 ## Stack
 
-React 19, Vite, TypeScript, `vite-plugin-pwa`, `upng-js`, `imagetracerjs`, `lucide-react` (`WandSparkles`, ISC)
+React 19, Vite, TypeScript, `vite-plugin-pwa`, `upng-js`, `imagetracerjs`, `react-easy-crop`, `lucide-react` (`WandSparkles`, ISC)
 
 ## License
 

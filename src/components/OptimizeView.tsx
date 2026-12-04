@@ -2,7 +2,7 @@ import { useForge } from '../hooks/useForge';
 import { CropEditor } from './CropEditor';
 import { Icon } from './Icon';
 import { Spinner } from './Spinner';
-import { MCP_MAX_BYTES, MCP_RECOMMENDED_MIN_PX } from '../constants';
+import { ChatGptMcpRequirements } from './ChatGptMcpRequirements';
 
 export function OptimizeView() {
   const f = useForge();
@@ -12,11 +12,7 @@ export function OptimizeView() {
 
   return (
     <section className="view optimizeView">
-      {!cropping && (
-        <p className="reqBanner reqBannerCompact">
-          MCP upload: PNG ≤{MCP_MAX_BYTES / 1024} KB, best ≥{MCP_RECOMMENDED_MIN_PX}px.
-        </p>
-      )}
+      <ChatGptMcpRequirements compact={cropping} />
 
       {cropping ? (
         <div className="uploadBar">

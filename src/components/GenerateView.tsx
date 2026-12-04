@@ -1,4 +1,5 @@
 import { useForge } from '../hooks/useForge';
+import { ChatGptMcpRequirements } from './ChatGptMcpRequirements';
 import { WandSparklesIcon } from './WandSparklesIcon';
 import { Spinner } from './Spinner';
 
@@ -7,9 +8,10 @@ export function GenerateView() {
 
   return (
     <section className="view">
-      <p className="reqBanner">
-        Generate a starting icon with <strong>Gemini</strong> (BYOK), then we optimize it to MCP
-        PNG limits. Add your key in Settings.
+      <ChatGptMcpRequirements />
+      <p className="notice generateLead">
+        Generate a draft with <strong>Gemini</strong> (BYOK), then crop and export on{' '}
+        <strong>Optimize</strong>. API key in Settings.
       </p>
 
       <div className="fieldGroup">

@@ -11,7 +11,15 @@ export default defineConfig({
     VitePWA({
       registerType: 'autoUpdate',
       injectRegister: 'auto',
-      includeAssets: ['favicon.svg', 'pwa-192.png', 'pwa-512.png', 'PRIVACY.md', 'DISCLAIMER.md'],
+      includeAssets: [
+        'logo-source.png',
+        'favicon-32.png',
+        'favicon-48.png',
+        'pwa-192.png',
+        'pwa-512.png',
+        'PRIVACY.md',
+        'DISCLAIMER.md',
+      ],
       manifest: {
         name: 'MCP Icon Forge',
         short_name: 'MCPForge',
