@@ -1,6 +1,10 @@
 # MCP Icon Forge
 
-Portfolio PWA that **optimizes PNG icons** for **ChatGPT custom MCP server** setup:
+**MCP Icon Forge** helps you **prepare an icon for a custom MCP connector** in ChatGPT — the image you upload when you add or edit a **custom MCP server** (MCP plugin) in Settings → Connectors.
+
+You bring any logo, screenshot, or AI draft; the app **crops to a square**, shows a **live file-size estimate**, and exports a **PNG** that matches ChatGPT’s upload rules. No paid backend: processing runs in your browser.
+
+ChatGPT’s icon field expects:
 
 - **PNG only** (for upload)
 - **Best at 256×256 px or larger**
