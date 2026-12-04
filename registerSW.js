@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/IMAGE-FOR-MCP-PLUGIN/sw.js', { scope: '/IMAGE-FOR-MCP-PLUGIN/' })})}
