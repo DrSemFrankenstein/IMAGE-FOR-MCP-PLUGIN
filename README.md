@@ -10,7 +10,9 @@ Also: optional **SVG trace** (not for MCP upload) and **Gemini BYOK** icon gener
 
 ## Live demo
 
-Deploy to GitHub Pages (workflow included) or run locally:
+**https://drsemfrankenstein.github.io/IMAGE-FOR-MCP-PLUGIN/**
+
+Deploy notes: [GITHUB_PUBLISH.md](./GITHUB_PUBLISH.md). Local dev:
 
 ```bash
 npm install
